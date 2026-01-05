@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+    color: #333;
+    padding: 20px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 14px;
+
+}
+.content img {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    border-radius: 13px;
+    transition: 0.3s ease;
+}
+
+.container img:hover{
+    transform: scale(1.07);
+}
+.content h1 {
+        margin: 25px 0 0;
+    font-size: 34px;
+}
+
+.content p {
+    margin-top: 16px;
+    font-size: 14px;
+    color: #777;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.box {
+    padding: 23px 50px;
+    margin-top: 20px;
+    background: #faefef;
+    border-radius: 8px
+    
+}
+
+.box .content-box h3 {
+    color: #a524a5;
+    position: relative;
+    top: -8px;
+    left: -29px;
+    font-size: 17px;
+}
+
+.box .content-box ul li {
+    line-height: 1.8;
+    padding: 0 20px;
+    margin: 0 -4px 5px;
+    font-size: 14px;
+}
+
+.container h2 {
+    margin: 20px 0;
+    color: rgb(167, 72, 40);
+}
+.container .preb li {
+    color: #777;
+    font-weight: 600;
+    line-height: 1.8;
+    padding: 0px 25px 10px;
+    margin: 0px 23px 2px;
+}
+hr {
+    margin-top: 20px;
+}
+.container ol li {
+        padding: 0 25px 10px;
+    margin: 3px 20px 5px;
+    color: #777;
+}
+.text{
+    font-size: 14px;
+    color: #777;
+    font-weight: bold;
+    margin-bottom: 10px;
+        display: flex;
+    justify-content: center;
+}
+.row {
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 18px;
+}
+.no-border{
+    border-bottom: none;
+}
+.value{
+        color: #d07a0b;
+    font-weight: bold;
+}
+
+.text-n{
+        font-size: 15px;
+    color: #777;
+    font-weight: 600;
+}
